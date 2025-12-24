@@ -1,0 +1,76 @@
+# Sistema de Nomenclatura de Vídeos de Exercícios
+
+## Padrão de Nomeação:
+`XXX_categoria_nome-portugues_english-name.mp4`
+
+## Exemplos de nomes organizados:
+
+### 🦵 Pernas & Glúteos (001-040)
+001_pernas_agachamento_squat.mp4
+002_pernas_agachamento-com-barra-nas-costas_barbell-back-squat.mp4
+003_pernas_agachamento-frontal_front-squat.mp4
+004_pernas_agachamento-goblet_goblet-squat.mp4
+005_pernas_agachamento-hack_hack-squat.mp4
+...
+
+### 🧍‍♂️ Peito (041-070)
+041_peito_supino-reto_bench-press.mp4
+042_peito_supino-reto-com-barra_barbell-bench-press.mp4
+043_peito_supino-reto-com-halteres_dumbbell-bench-press.mp4
+044_peito_supino-inclinado_incline-bench-press.mp4
+...
+
+### 🧲 Costas (071-105)
+071_costas_puxada-frontal_lat-pulldown.mp4
+072_costas_puxada-frontal-pegada-aberta_wide-grip-lat-pulldown.mp4
+073_costas_puxada-frontal-pegada-fechada_close-grip-lat-pulldown.mp4
+074_costas_barra-fixa_pull-up.mp4
+...
+
+### 💪 Ombros (106-135)
+106_ombros_desenvolvimento-de-ombros_shoulder-press.mp4
+107_ombros_desenvolvimento-com-barra_barbell-overhead-press.mp4
+108_ombros_desenvolvimento-com-halteres_dumbbell-shoulder-press.mp4
+...
+
+### 💪 Bíceps (136-155)
+136_biceps_rosca-biceps_bicep-curl.mp4
+137_biceps_rosca-direta-com-barra_barbell-curl.mp4
+138_biceps_rosca-com-halteres_dumbbell-curl.mp4
+...
+
+### 💪 Tríceps (156-175)  
+156_triceps_triceps-no-pulley_triceps-pushdown.mp4
+157_triceps_triceps-com-corda_rope-pushdown.mp4
+158_triceps_triceps-com-barra-reta_straight-bar-pushdown.mp4
+...
+
+### 🧠 Core/Abdômen (176-200)
+176_core_prancha_plank.mp4
+177_core_prancha-lateral_side-plank.mp4
+178_core_abdominal-crunch_crunch.mp4
+...
+
+## Estrutura de Pastas:
+videos/
+├── 01_Pernas_Gluteos/
+│   ├── 001_pernas_agachamento_squat.mp4
+│   ├── 002_pernas_agachamento-com-barra-nas-costas_barbell-back-squat.mp4
+│   └── ...
+├── 02_Peito/
+│   ├── 041_peito_supino-reto_bench-press.mp4
+│   └── ...
+├── 03_Costas/
+│   ├── 071_costas_puxada-frontal_lat-pulldown.mp4
+│   └── ...
+├── 04_Ombros/
+├── 05_Biceps/
+├── 06_Triceps/
+└── 07_Core_Abdomen/
+
+## Vantagens desta organização:
+1. **Numeração sequencial** - fácil de ordenar e localizar
+2. **Categoria clara** - organização por grupo muscular  
+3. **Nome em português** - identificação rápida
+4. **Nome em inglês** - busca internacional e compatibilidade
+5. **Estrutura escalável** - fácil adicionar novos exercícios

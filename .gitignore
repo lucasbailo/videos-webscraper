@@ -1,3 +1,22 @@
 .env
 .claude
 videos
+
+# JSON mockados gerados
+exercise_videos_mock*.json
+exercise_mapping.json
+
+# Logs
+logs/
+temp/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg-info/
+dist/
+build/

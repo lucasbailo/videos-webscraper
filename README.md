@@ -1,4 +1,4 @@
-# 🎬 VideoWebScrap - Sistema de Download de Vídeos de Exercícios
+# 🎬 VideoWebScrap - Sistema de Download de Vídeos de Exercícios - Essa é a versão de Downloads
 
 Sistema automatizado para baixar vídeos curtos de exercícios de academia a partir de múltiplas fontes da web, organizados de forma inteligente para uso em aplicativos fitness.
 
